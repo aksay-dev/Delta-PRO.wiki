@@ -1,1 +1,4 @@
-Welcome to the Delta-PRO wiki!
+Добро пожаловать в Delta-PRO WiKi!  
+Работы над проектом начались в 06.09.2024 г.  
+В работе принимали участие Андрей Аксайский [aksay-dev](https://github/aksay-dev) и Сергей Квартник.
+
