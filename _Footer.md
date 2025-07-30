@@ -1,1 +1,1 @@
-Подвал
+[На главную страницу](https://github.com/aksay-dev/Delta-PRO/wiki)
