@@ -13,8 +13,8 @@
 
 ***
 
-Презентация стабилизатора: 
-[Delta_PRO v0.3.0.pptx](https://github.com/user-attachments/files/21519822/Delta_PRO.v0.3.0.pptx)  
-Сайт стабилизатора: 
-https://ddk-laboratory.tilda.ws  
+[Презентация стабилизатора](https://github.com/user-attachments/files/21519822/Delta_PRO.v0.3.0.pptx)  
+
+[Сайт стабилизатора](https://ddk-laboratory.tilda.ws)  
+[Отличительные особенности](https://github.com/aksay-dev/Delta-PRO/wiki/v0.3.0-%D0%9E%D1%82%D0%BB%D0%B8%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BE%D1%81%D0%BE%D0%B1%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D0%BE%D1%82-v0.2.0--%D0%B8-v0.1.0)
 
