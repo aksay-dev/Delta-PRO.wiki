@@ -16,5 +16,5 @@
 Презентация стабилизатора: 
 [Delta_PRO v0.3.0.pptx](https://github.com/user-attachments/files/21519822/Delta_PRO.v0.3.0.pptx)  
 Сайт стабилизатора: 
-https://ddklab.tilda.ws  
+https://ddk-laboratory.tilda.ws  
 
