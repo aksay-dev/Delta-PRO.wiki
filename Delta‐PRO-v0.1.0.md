@@ -36,4 +36,4 @@
 
 ### Сравнение с конкурентами
 1. [SKAT Бастион vs Delta-PRO DDK Lab](https://github.com/aksay-dev/Delta-PRO/wiki/v0.1.0-SKAT-%D0%91%D0%B0%D1%81%D1%82%D0%B8%D0%BE%D0%BD-vs-Delta%E2%80%90PRO-DDK-Lab)
-2. [Optima Энерготех vs Delta-PRO DDK Lab](/)
+2. [Optima Энерготех vs Delta-PRO DDK Lab](https://github.com/aksay-dev/Delta-PRO/wiki/Optima-%D0%AD%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%82%D0%B5%D1%85-vs-Delta%E2%80%90PRO-DDK-Lab)
