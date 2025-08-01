@@ -30,4 +30,4 @@
 
 ***
 
-[Расчет себестоимости](https://github.com/aksay-dev/Delta-PRO/wiki/v0.1.0-%D0%A0%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D1%81%D0%B5%D0%B1%D0%B5%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8)
+[Расчет себестоимости 15000VA](https://github.com/aksay-dev/Delta-PRO/wiki/v0.1.0-%D0%A0%D0%B0%D1%81%D1%87%D0%B5%D1%82-%D1%81%D0%B5%D0%B1%D0%B5%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8)
