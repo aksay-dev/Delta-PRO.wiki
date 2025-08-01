@@ -16,9 +16,9 @@
 
 ### Галерея
 
-* [v0.1.0](https://github.com/aksay-dev/Delta-PRO/wiki/v0.1.0-%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8F)
-* [v0.2.0](https://github.com/aksay-dev/Delta-PRO/wiki)
-* [v0.3.0](https://github.com/aksay-dev/Delta-PRO/wiki)
+* [Delta-PRO v0.1.0](https://github.com/aksay-dev/Delta-PRO/wiki/v0.1.0-%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8F)
+* [Delta-PRO v0.2.0](https://github.com/aksay-dev/Delta-PRO/wiki)
+* [Delta-PRO v0.3.0](https://github.com/aksay-dev/Delta-PRO/wiki)
 
 
 
