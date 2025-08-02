@@ -19,17 +19,17 @@
 * [DDK Lab Delta-PRO v0.1.0](https://github.com/aksay-dev/Delta-PRO/wiki/v0.1.0-%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8F)
 * [DDK Lab Delta-PRO v0.2.0](https://github.com/aksay-dev/Delta-PRO/wiki)
 * [DDK Lab Delta-PRO v0.3.0](https://github.com/aksay-dev/Delta-PRO/wiki)
-* [Бастион SKAT STL-15000](/)
-* [Энерготех OPTIMA+ 15000](/)
-* [Энергия Classic 15000](/)
+* [Бастион SKAT STL-15000](https://bast.ru/products/stabilizers/skat-stl-15000)
+* [Энерготех OPTIMA+ 15000](https://www.energoteh.ru/catalog/seriya-optimum/energotekh-optimum-15000/)
+* [Энергия Classic 15000](https://xn--c1adkrq9eta.xn--p1ai/product/stabilizatory-napryazheniya-energiya-classic)
 
 ***
 
 ### Конкуренты
 
-* [Рынок стабилизаторов сетевого напряжения](/)
-* [Сравнительные характеристики](/)
-* [Обследование стабилизатора Бастион SKAT STL-10000](/)
+* [Рынок стабилизаторов сетевого напряжения](https://github.com/aksay-dev/Delta-PRO/wiki)
+* [Сравнительные характеристики](https://github.com/aksay-dev/Delta-PRO/wiki)
+* [Обследование стабилизатора Бастион SKAT STL-10000]https://github.com/aksay-dev/Delta-PRO/wiki()
 
 
 
