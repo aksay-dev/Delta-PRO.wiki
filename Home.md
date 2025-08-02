@@ -29,7 +29,5 @@
 
 * [Рынок стабилизаторов сетевого напряжения](https://github.com/aksay-dev/Delta-PRO/wiki)
 * [Сравнительные характеристики](https://github.com/aksay-dev/Delta-PRO/wiki)
-* [Обследование стабилизатора Бастион SKAT STL-10000]https://github.com/aksay-dev/Delta-PRO/wiki()
-
-
+* [Обследование стабилизатора Бастион SKAT STL-10000](https://github.com/aksay-dev/Delta-PRO/wiki)
 
