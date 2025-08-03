@@ -3,4 +3,4 @@
 
 ***
 
-[Delta_PRO_Gantt.pdf](https://github.com/user-attachments/files/21567126/Delta_PRO_Gantt.pdf)
+[Скачать файл Delta_PRO_Gantt.pdf](https://github.com/user-attachments/files/21567126/Delta_PRO_Gantt.pdf)
