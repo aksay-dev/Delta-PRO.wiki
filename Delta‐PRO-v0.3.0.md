@@ -4,11 +4,10 @@
 
 Проект начат в июле 2025 г.  
 Состояние проекта - создание электрической принципиальной схемы  
-Ожидаемый срок выхода MVP продукта v 0.3.0 - 01.10.2025 г.  
+Ожидаемый срок выхода MVP продукта v 0.3.X - 01.12.2025 г.  
 
 ***
 
-[История версий](https://github.com/aksay-dev/Delta-PRO/wiki/v0.3.0-%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B9)  
 [Принципиальная схема](https://github.com/aksay-dev/Delta-PRO/wiki/v0.3.0-%D0%9F%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D1%81%D1%85%D0%B5%D0%BC%D0%B0)  
 [Спецификация](https://github.com/aksay-dev/Delta-PRO/wiki/v0.3.0-%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F)  
 [Печатная плата](https://github.com/aksay-dev/Delta-PRO/wiki/v0.3.0-%D0%9F%D0%B5%D1%87%D0%B0%D1%82%D0%BD%D0%B0%D1%8F-%D0%BF%D0%BB%D0%B0%D1%82%D0%B0)  
