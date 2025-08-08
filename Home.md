@@ -1,4 +1,4 @@
-<img width="917" height="413" alt="horisontal" src="https://github.com/user-attachments/assets/2d548c90-fc89-4d35-ae05-78c5a281a4bf" />  
+<img width="917" src="https://github.com/user-attachments/assets/2d548c90-fc89-4d35-ae05-78c5a281a4bf" />  
 
 ***
 
@@ -13,6 +13,7 @@
 
 ### Версии Delta-PRO:
 
+* [История версий](https://github.com/aksay-dev/Delta-PRO/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B9-Delta%E2%80%90PRO)
 * [Delta-PRO v0.1.0](https://github.com/aksay-dev/Delta-PRO/wiki/Delta%E2%80%90PRO-v0.1.0)  
 * [Delta_PRO v0.2.0](https://github.com/aksay-dev/Delta-PRO/wiki/Delta%E2%80%90PRO-v0.2.0)  
 * [Delta_PRO v0.3.0](https://github.com/aksay-dev/Delta-PRO/wiki/Delta%E2%80%90PRO-v0.3.0)  
