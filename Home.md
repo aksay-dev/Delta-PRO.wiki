@@ -17,16 +17,14 @@
 * [История версий](https://github.com/aksay-dev/Delta-PRO/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B9-Delta%E2%80%90PRO)
 * [Delta-PRO v0.1.0](https://github.com/aksay-dev/Delta-PRO/wiki/Delta%E2%80%90PRO-v0.1.0)  
 * [Delta_PRO v0.2.0](https://github.com/aksay-dev/Delta-PRO/wiki/Delta%E2%80%90PRO-v0.2.0)  
-* [Delta_PRO v0.3.0](https://github.com/aksay-dev/Delta-PRO/wiki/Delta%E2%80%90PRO-v0.3.0)  
+* [Microtec v0.3.0]()  
 
 ***
 
 ### Галерея
 
-* [Файл презентации](https://github.com/user-attachments/files/21567395/Delta_PRO.v0.3.0.pdf)
-* [DDK Lab Delta-PRO v0.1.0](https://github.com/aksay-dev/Delta-PRO/wiki/v0.1.0-%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8F)
-* [DDK Lab Delta-PRO v0.2.0](https://github.com/aksay-dev/Delta-PRO/wiki)
-* [DDK Lab Delta-PRO v0.3.0](https://github.com/aksay-dev/Delta-PRO/wiki)
+* [Файл презентации Microtec v0.3.0](https://github.com/user-attachments/files/21567395/Delta_PRO.v0.3.0.pdf)
+* [Delta-PRO v0.1.0](https://github.com/aksay-dev/Delta-PRO/wiki/v0.1.0-%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8F)
 * [Бастион SKAT STL-15000](https://bast.ru/products/stabilizers/skat-stl-15000)
 * [Энерготех OPTIMA+ 15000](https://www.energoteh.ru/catalog/seriya-optimum/energotekh-optimum-15000/)
 * [Энергия Classic 15000](https://xn--c1adkrq9eta.xn--p1ai/product/stabilizatory-napryazheniya-energiya-classic)
@@ -50,7 +48,7 @@
 
 ### Преимущества
 * [Наши инновационные решения](https://github.com/aksay-dev/Delta-PRO/wiki/%D0%98%D0%BD%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D1%8F)  
-* [Железо и алгоритмы Delta-PRO v1.3.0](https://github.com/aksay-dev/Delta-PRO/wiki/%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BE-%D0%B8-%D0%B0%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC%D1%8B-Delta%E2%80%90PRO-v1.3.0)  
-* [Преимущества Delta-PRO v1.3.0](https://github.com/aksay-dev/Delta-PRO/wiki/%D0%9F%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0-Delta%E2%80%90PRO-v1.3.0.)
+* [Железо и алгоритмы Microtec v0.3.0](https://github.com/aksay-dev/Delta-PRO/wiki/%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BE-%D0%B8-%D0%B0%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC%D1%8B-Delta%E2%80%90PRO-v1.3.0)  
+* [Преимущества Microtec v0.3.0](https://github.com/aksay-dev/Delta-PRO/wiki/%D0%9F%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0-Delta%E2%80%90PRO-v1.3.0.)
 
 ***
