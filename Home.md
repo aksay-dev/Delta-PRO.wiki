@@ -23,7 +23,7 @@
 
 ### Галерея
 
-* Скачать файл презентации [Delta_PRO.v0.3.0.pdf](https://github.com/user-attachments/files/21567395/Delta_PRO.v0.3.0.pdf)
+* [Файл презентации](https://github.com/user-attachments/files/21567395/Delta_PRO.v0.3.0.pdf)
 * [DDK Lab Delta-PRO v0.1.0](https://github.com/aksay-dev/Delta-PRO/wiki/v0.1.0-%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8F)
 * [DDK Lab Delta-PRO v0.2.0](https://github.com/aksay-dev/Delta-PRO/wiki)
 * [DDK Lab Delta-PRO v0.3.0](https://github.com/aksay-dev/Delta-PRO/wiki)
@@ -54,4 +54,3 @@
 * [Преимущества Delta-PRO v1.3.0](https://github.com/aksay-dev/Delta-PRO/wiki/%D0%9F%D1%80%D0%B5%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0-Delta%E2%80%90PRO-v1.3.0.)
 
 ***
-
