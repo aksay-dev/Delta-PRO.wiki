@@ -23,7 +23,7 @@
 
 ### Галерея
 
-* [Презентация _Microtec_v0.3.0_.pptx](https://github.com/user-attachments/files/21737215/_Microtec_v0.3.0_.pptx)
+* [Презентация Microtec v0.3.0.pdf](https://github.com/user-attachments/files/21740506/_Microtec_v0.3.0_.pdf)
 * [Delta-PRO v0.1.0](https://github.com/aksay-dev/Delta-PRO/wiki/v0.1.0-%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8F)
 * [Бастион SKAT STL-15000](https://bast.ru/products/stabilizers/skat-stl-15000)
 * [Энерготех OPTIMA+ 15000](https://www.energoteh.ru/catalog/seriya-optimum/energotekh-optimum-15000/)
