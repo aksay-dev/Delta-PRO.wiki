@@ -8,16 +8,16 @@
 
 ***
 
-### [История создания Delta-PRO](https://github.com/aksay-dev/Delta-PRO/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%BF%D0%BE%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-Delta%E2%80%90PRO)
+### [История создания Delta-PRO и Microtec](https://github.com/aksay-dev/Delta-PRO/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%BF%D0%BE%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-Delta%E2%80%90PRO)
 
 ***
 
-### Версии Delta-PRO:
+### Версии Delta-PRO и Microtec:
 
 * [История версий](https://github.com/aksay-dev/Delta-PRO/wiki/%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D0%B9-Delta%E2%80%90PRO)
-* [Delta-PRO v0.1.0](https://github.com/aksay-dev/Delta-PRO/wiki/Delta%E2%80%90PRO-v0.1.0)  
-* [Delta_PRO v0.2.0](https://github.com/aksay-dev/Delta-PRO/wiki/Delta%E2%80%90PRO-v0.2.0)  
-* [Microtec v0.3.0]()  
+* [Delta-PRO v0.1.0](https://github.com/aksay-dev/Delta-PRO/wiki/Delta%E2%80%90PRO-v0.1.0)
+* [Delta_PRO v0.2.0](https://github.com/aksay-dev/Delta-PRO/wiki/Delta%E2%80%90PRO-v0.2.0)
+* [Microtec v0.3.0]()
 
 ***
 
