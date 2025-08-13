@@ -59,6 +59,50 @@
 
 ---
 
+ID | Epic | Task | Role | Assignee | Priority | Acceptance Criteria
+-- | -- | -- | -- | -- | -- | --
+1 | Project Init | Утверждение целей и ТЗ | PM | Сергей Полупанов | High | Подписанное ТЗ, цели оформлены в Wiki / RedMine
+2 | Project Init | Формирование команды и распределение ролей | PM | Сергей Полупанов | High | Вся команда с ролями в RedMine
+3 | Planning | Разработка архитектурной схемы c описанием | Team Lead | Олег Хачкинаев | High | Архитектурная диаграмма + поясняющий документ
+4 | Planning | Составление плана-графика (Gantt) | PM | Сергей Полупанов | High | План-график в RedMine
+5 | Agile Setup | Настройка Agile-доски, спринты, условий DoD | Agile Master | Олег Хачкинаев | High | Канбан и DoD в системе настроены
+6 | Agile Setup | Проведение планирования первого спринта | Agile Master | Олег Хачкинаев | Medium | Backlog первого спринта утверждён
+
+
+ID | Epic | Task | Role | Assignee | Priority | Acceptance Criteria
+-- | -- | -- | -- | -- | -- | --
+7 | Hardware Dev | Разработка принципиальной схемы | Hardware Engineer / Architect | Андрей Аксайский | High | PDF / CAD-схема
+8 | Hardware Dev | Выбор и валидация компонентной базы | Hardware Engineer | Андрей Аксайский | High | Подтверждённые компоненты с поставщиками
+9 | PCB Design | Проектирование PCB, Gerber файлы | Hardware Engineer | Андрей Аксайский | High | Gerber + 3D-модель, готовая к изготовлению
+10 | Firmware Dev | Разработка прошивки v0.1 (True RMS, Adaptive Zero Cross…) | Firmware Developer / Architect | Андрей Аксайский | High | Функциональная прошивка с тестами
+11 | Firmware Dev | Интеграция алгоритмов защиты (перегрузка, перегрев…) | Firmware Developer | Андрей Аксайский | High | Алгоритмы проверены и задокументированы
+12 | Firmware Dev | Интеграция IoT (Wi-Fi/LAN, MQTT, Home Assistant, голосовые ассистенты…) | IoT & Integration Specialist | Дмитрий Емельяненко | Medium | Подключение работает, интеграции протестированы
+
+
+
+ID | Epic | Task | Role | Assignee | Priority | Acceptance Criteria
+-- | -- | -- | -- | -- | -- | --
+13 | Software Dev | Разработка мобильного приложения | Software Developer | Дмитрий Емельяненко | Medium | Демо-версия для платформ iOS/Android
+14 | Web/UI | Разработка web-интерфейса и UX/UI | Software Developer / UX/UI Designer | Дмитрий Емельяненко / TBD | Medium | Интерфейс с основным UX, работающий на веб-версии
+15 | Backend/API | Создание API для IoT и взаимодействия | Software Developer | Дмитрий Емельяненко | Medium | API протестирован и задокументирован
+
+
+ID | Epic | Task | Role | Assignee | Priority | Acceptance Criteria
+-- | -- | -- | -- | -- | -- | --
+16 | QA & Testing | Разработка тест-кейсов и QA процесса | QA Engineer | Дмитрий Емельяненко | High | Набор тестов, покрытие функционала, DoD в системе установлено
+17 | QA & Testing | Функциональное, нагрузочное, регрессионное тестирование | QA Engineer | Дмитрий Емельяненко | High | Отчёты о тестировании, отсутствуют критические дефекты
+18 | DevOps | Настройка CI/CD процессов | DevOps Engineer | Дмитрий Емельяненко | Medium | CI сборка, автоматизация деплоя, мониторинг работают
+19 | QA & Testing | Интеграция тестов в CI/CD | QA Engineer | Дмитрий Емельяненко | Medium | Автоматические тесты запускаются при каждом коммите
+
+
+ID | Epic | Task | Role | Assignee | Priority | Acceptance Criteria
+-- | -- | -- | -- | -- | -- | --
+20 | Documentation | Создание руководства пользователя и паспорт изделия | TBD Technical Writer | TBD | Medium | Документация оформлена в Markdown и размещена в Wiki
+21 | Documentation | Подготовка BOM, чертежей для производства | Constructor / Hardware Engineer | TBD / Андрей Аксайский | Medium | BOM + чертежи в RedMine
+22 | Support Process | Определение структуры поддержки, баг-репортов | QA / PM | Дмитрий Емельяненко / Сергей Полупанов | Medium | Процессы документированы, баги поступают и обрабатываются
+
+---
+
 **Старт:** 13.08.2025  
 **Финиш:** 31.12.2025 (продажи с 01.01.2026)  
 **Методы управления:** Agile + контроль по этапам (Milestones)  
